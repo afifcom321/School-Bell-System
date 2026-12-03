@@ -1,4 +1,4 @@
-# 🔔 School Bell System. . 
+# 🔔 School Bell System
 
 **Bahasa:** Indonesia | [English](README.en.md)
 
